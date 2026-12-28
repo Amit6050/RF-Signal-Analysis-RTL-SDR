@@ -104,5 +104,5 @@ pytest -q
 - Export spectrum measurements to CSV
 - Add GNU Radio Companion flowgraph and hardware validation results
 
-## Resume description (only after running and verifying)
-**RF Signal Analysis Using RTL-SDR and Python** — Developed an SDR analysis application featuring complex I/Q acquisition, FFT-based spectrum visualization, I/Q constellation plots, waterfall display and basic FM demodulation. Includes synthetic signal mode for DSP testing and optional RTL-SDR hardware input.
+## Resume description
+**RF Signal Analysis Using RTL-SDR and Python** — Developed and tested a Python-based Software Defined Radio (SDR) application featuring synthetic complex I/Q signal generation and analysis, FFT-based spectrum visualization, I/Q constellation plots, waterfall display and basic FM demodulation. Built an interactive Streamlit dashboard with optional RTL-SDR hardware input for live signal acquisition.
